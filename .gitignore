@@ -1,0 +1,47 @@
+# Windows 시스템 파일
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Windows 임시 파일
+*.tmp
+*.temp
+~$*
+
+# AppData 폴더
+AppData/
+
+# Visual Studio / VS Code
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# 로그 파일
+*.log
+
+# OS 생성 파일 (macOS 호환)
+.DS_Store
